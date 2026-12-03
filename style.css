@@ -1,0 +1,65 @@
+/*General page styling*/
+body{
+    font-family: Arial,sans-serif;
+    background-color: #f0f4f8;
+    margin:0;
+    padding:20px;
+}
+
+/*Main container*/
+.container{
+    max-width:500px;
+    margin:30px auto;
+    background-color: white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0,0.1);
+}
+/*Main heading*/
+h1{
+    text-align:center;
+    color:#176b4d;
+}
+p{
+    text-align:center;
+    color:#666;
+}
+/*input labels*/
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+    color:#333;
+}
+/*input fields*/
+input{
+    width:100%;
+    padding:11px;
+    margin-top:6px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+    font-size:15px
+}
+/*input focus  effect*/
+button{
+    width:100%;
+    padding:13px;
+    margin-top:25px;
+    background-color:#176b4d;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor: pointer;
+}
+/*Button hover effect*/
+button:hover{
+    background-color:#104d37;
+}
+/*Results section*/
+#result{
+    margin-top:20px;
+    padding:15px;
+    border-radius:5px;
+}

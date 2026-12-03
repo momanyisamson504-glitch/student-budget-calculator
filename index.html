@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Student Budget Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="container">
+            <h1>Student Budget Calculator</h1>
+            <p>Manage your monthly student expenses</p>
+
+            <form id="budgetForm">
+
+                <label>Student Name</label>
+                <input type="text" id="studentName" placeholder="Enter your name"required>
+
+                <label>Monthly Allowance(ksh)</label>
+                <input type="number" id="Allowance" placeholder="Enter your monthly allowance" min="0" required>
+
+                <h3>Monthly Expenses</h3>
+
+                <label>Rent(ksh)</label>
+                <input type="number" id="rent" value="0" min="0">
+
+                <label>Food(ksh)</label>
+                <input type="number" id="food" value="0" min="0">
+
+                <label>Transport(ksh)</label>
+                <input type="number" id="transport" value="0" min="0">
+
+                <label>Internet(ksh)</label>
+                <input type="number" id="internet" value="0" min="0">
+
+                <label>Other Expenses(ksh)</label>
+                <input type="number" id="other" value="0" min="0">
+
+                <button type="submit">Calculate Budget</button>
+
+                </form>
+                <div id="result"></div>
+        </div>
+
+        <script src="script.js" defer></script>
+    </body>
+</html>
